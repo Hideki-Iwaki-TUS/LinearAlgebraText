@@ -66,5 +66,62 @@
 	\textcolor{red}{$n$次実対称行列$A$の$n$個の固有値$\lambda_1,\lambda_2,\cdots,\lambda_n$がすべて異なっているとする．このとき，$\boldsymbol{x}_i$を固有値$\lambda_i$に対する固有ベクトルとして，$\boldsymbol{p}=
 		\frac{\boldsymbol{x_i}}{\sqrt{\boldsymbol{x}_i^\top\boldsymbol{x}_i}}$とすると，} 
 \end{description}
+\item[p.166, l.9〜] 
+\begin{description}
+	\item[誤：] 
+	\begin{align*}
+		\Delta_1q(\boldsymbol{x})
+		&= a_{11}q(\boldsymbol{x})\\
+		&=\\
+		&=\\
+		&=a_{11}^2x_1^2+2a_{11}a_{12}x_1x_2
+		+a_{12}^2x_2-a_{12}^2x_2+a_{11}a_{22}x_2^2\\
+		&=\\
+		&=\\
+		&= (a_{11}x_1+a_{12}x_2)^2+\Delta_2 x^2
+	\end{align*}
+	\item[正：]
+		\begin{align*}
+		\Delta_1q(\boldsymbol{x})
+		&= a_{11}q(\boldsymbol{x})\\
+		&=\\
+		&=\\
+		&=a_{11}^2x_1^2+2a_{11}a_{12}x_1x_2
+		+a_{12}^2x_2^{\textcolor{red}{2}}-a_{12}^2x_2^{\textcolor{red}{2}}+a_{11}a_{22}x_2^2\\
+		&=\\
+		&=\\
+		&= (a_{11}x_1+a_{12}x_2)^2+\Delta_2 x_{\textcolor{red}{2}}^2
+	\end{align*}
+\end{description}
+\item[p.173, 下からl.1〜l.4] 
+\begin{description}
+	\item[誤：] 
+	\begin{align*}
+	& \frac{\partial g}{\partial x_1}\frac{\textcolor{red}{\partial} \phi}{\textcolor{red}{\partial}  x_2}+\frac{\partial g}{\partial x_2}
+		= 0.\\
+\mbox{∴}\quad &
+\frac{\textcolor{red}{\partial}  \phi}{\textcolor{red}{\partial} x_2}
+		= -\frac{1}{\partial g/\partial x_1}
+		\frac{\partial g}{\partial x_2}.
+		&\\
+		&\\
+		0&=	\frac{\partial f}{\partial x_2}
+		+	\frac{\partial f}{\partial x_1}\frac{\textcolor{red}{\partial} \phi}{\textcolor{red}{\partial} x_2}
+	\end{align*}
+	\item[正：]
+	\begin{align*}
+	& \frac{\partial g}{\partial x_1}\frac{	\textcolor{red}{\mathrm{d}} \phi}{	\textcolor{red}{\mathrm{d}} x_2}+\frac{\partial g}{\partial x_2}
+	= 0.\\
+	\mbox{∴}\quad &
+	\frac{	\textcolor{red}{\mathrm{d}} \phi}{	\textcolor{red}{\mathrm{d}} x_2}
+	= -\frac{1}{\partial g/\partial x_1}
+	\frac{\partial g}{\partial x_2}.
+	&\\
+	&\\
+	0&=	\frac{\partial f}{\partial x_2}
+	+	\frac{\partial f}{\partial x_1}\frac{
+		\textcolor{red}{\mathrm{d}} \phi}{	\textcolor{red}{\mathrm{d}} x_2}
+\end{align*}
+\end{description}
 \end{enumerate}
 \end{document}
